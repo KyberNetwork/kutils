@@ -21,6 +21,7 @@ var MapCorrelatedTokens = map[string]map[string]map[string]string{
 			"USDf":      "0xFa2B947eEc368f42195f24F36d2aF29f7c24CeC2",
 			"frxUSD":    "0xcacd6fd266af91b8aed52accc382b4e165586e29",
 			"liquidUSD": "0x08c6F91e2B681FaF5e17227F2a44C307b3C1364C",
+			"eUSD":      "0xA0d69E286B938e21CBf7E51D71F6A4c8918f482F",
 		},
 		"eth": {
 			"WETH":          "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
