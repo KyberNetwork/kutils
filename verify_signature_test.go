@@ -1,11 +1,13 @@
 package kutils_test
 
 import (
-	"github.com/KyberNetwork/kutils"
-	"github.com/stretchr/testify/require"
+	"math"
 	"regexp"
 	"testing"
 	"time"
+
+	"github.com/KyberNetwork/kutils"
+	"github.com/stretchr/testify/require"
 )
 
 func TestVerifySignature(t *testing.T) {
@@ -32,7 +34,7 @@ func TestVerifySignature(t *testing.T) {
 					Address:   "0x63FaC9201494f0bd17B9892B9fae4d52fe3BD377",
 				},
 				authMessageRegexp: kutils.DefaultAuthRegexp,
-				authExpiry:        10000 * time.Hour,
+				authExpiry:        math.MaxInt64, // fixed signed timestamp, must never expire
 			},
 			wantErr: false,
 		},
